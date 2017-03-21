@@ -11,6 +11,12 @@ At each level of data processing, a metadata header is written to each output fi
 **2. List of variables contained in the data file**
 * what does each column of data represent?
 * what are the units of the data?
+* _Default variables:_
+   * Time: YYYY, MM, DD, hh, mm, ss, EPOCH_TIME
+   * Instrument performance: ALARM_STATUS, INST_STATUS, CavityPressure, CavityTemp, WarmBoxTemp,DasTemp,EtalonTemp
+   * Valve status (relevant in some setups, not in others): MPVPosition, OutletValve, ValveMask
+   * Humidity and Isotope Measurements: H2O, Delta_18_16, Delta_D_H
+   * Other spectral info: CH4, n2_flag, baseline_shift, slope_shift, residuals
 
 #### L1
 Is there actually anything new that needs to be added here?
