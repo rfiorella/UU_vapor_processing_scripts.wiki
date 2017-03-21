@@ -18,6 +18,11 @@ At each level of data processing, a metadata header is written to each output fi
    * Humidity and Isotope Measurements: H2O, Delta_18_16, Delta_D_H
    * Other spectral info: CH4, n2_flag, baseline_shift, slope_shift, residuals
 
+**3. Details about how the script was run:**
+* Time stamp for when the data was processed (specifically, the moment that line in attach.L0.header is called)
+* What values were specified for averaging.length.in.minutes and minimum.number.of.datapoints in the L0_user_specs.R file? Respectively, these choose for the ambient data: (a) the time resolution of the output L0 ambient data and (b) how many measurement points within each unit of "time resolution" were required to average, report data? For example, default values are 1 and 20, which means at least 20 measurements must be present in a 1 minute block to report that average.
+* Time resolution for calibration data also reported, but this script does not change it! It's hard coded to be 1/70 minutes/observation.
+
 #### L1
 Is there actually anything new that needs to be added here?
 
